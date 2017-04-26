@@ -3,6 +3,7 @@
 
 ### Workspace ###
 This workspace script is more up-to-date than the [upgrade script](UpgradeSs3ToRc2).
+```
 |  deployBlock classesWithClassHistory changedClassNames migrationClassNames  localPath sqsVersion  sVersion glassVersion
  migrationClasses instanceList symbolList instanceCount array migrationDoBlock ssModelSubclasses cacheRepository sourceMap |
  localPath := '/path/to/cache'.
@@ -266,4 +267,5 @@ classesWithClassHistory size + 1 to: instanceList size do: [:index |
                 instance properties removeKey: #stringsSatisfyBlocks ifAbsent: [] ]].
 SSMember class removeSelector: #instVarMappingTo:.
 SSProject class removeSelector: #instVarMappingTo:.
-System commitTransaction ifFalse: [ nil error: 'commit failed' ].}}}```
+System commitTransaction ifFalse: [ nil error: 'commit failed' ].}}}
+```
